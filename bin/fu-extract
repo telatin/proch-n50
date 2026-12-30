@@ -122,6 +122,16 @@ __END__
 
 =encoding UTF-8
 
+=head1 SYNOPSIS
+
+    fu-extract [options] InputFile.fa [InputFile2.fa ...]
+
+=head1 DESCRIPTION
+
+Extract sequences from FASTA files by matching sequence names against a pattern,
+a list of names, or by length criteria. Supports case-insensitive matching and
+reading names from tab-separated files.
+
 =head1 PARAMETERS
 
 =over 4

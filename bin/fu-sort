@@ -255,10 +255,6 @@ __END__
 
 =encoding UTF-8
 
-=head1 NAME
-
-fu-sort - Sort sequences by size with flexible output formatting
-
 =head1 SYNOPSIS
 
     fu-sort [options] filename [...]

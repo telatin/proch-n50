@@ -249,10 +249,6 @@ __END__
 
 =encoding UTF-8
 
-=head1 NAME
-
-fu-len - Filter and manipulate FASTA/FASTQ files based on sequence length
-
 =head1 SYNOPSIS
 
     fu-len [options] FILE1 [FILE2 ...]

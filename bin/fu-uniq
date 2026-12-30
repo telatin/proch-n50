@@ -228,10 +228,6 @@ __END__
 
 =encoding UTF-8
 
-=head1 NAME
-
-fu-uniq - Dereplicate sequences and generate abundance information
-
 =head1 SYNOPSIS
 
     fu-uniq [options] input.fa > uniq.fa

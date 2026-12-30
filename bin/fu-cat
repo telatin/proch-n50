@@ -174,10 +174,6 @@ __END__
 
 =encoding UTF-8
 
-=head1 NAME
-
-fu-cat - concatenate FASTA or FASTQ files
-
 =head1 SYNOPSIS
 
   fu-cat [options] [FILE1 FILE2 FILE3...]

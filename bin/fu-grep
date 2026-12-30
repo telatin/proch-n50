@@ -248,10 +248,6 @@ __END__
 
 =encoding UTF-8
 
-=head1 NAME
-
-fu-grep - Extract sequences using patterns from FASTA/FASTQ files
-
 =head1 SYNOPSIS
 
     fu-grep [options] Pattern InputFile.fa [...]

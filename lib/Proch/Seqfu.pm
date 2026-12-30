@@ -5,8 +5,6 @@ use strict;
 use warnings;
 use 5.014;
 use Carp qw(confess);
-use Data::Dumper;
-use Term::ANSIColor qw(:constants);
 use base 'Exporter';
 
 # Version and configuration
@@ -108,6 +106,14 @@ Controls verbose output. Set to 1 to enable verbose messages, 0 to disable.
 
 =back
 
+=head2 split_string
+
+    my $formatted = split_string($input_string);
+
+Splits a string into lines of length C<$fu_linesize>. Returns the formatted string
+with line breaks. This is an internal helper used by C<fu_printfasta> and
+C<fu_printfastq>.
+
 =cut
 
 
@@ -160,7 +166,7 @@ sub is_seq {
 # Get reverse complement
 sub rc {
     my $sequence = reverse($_[0]);
-    return unless is_seq($sequence);
+    return undef unless is_seq($sequence);
     
     if ($sequence =~ /U/i) {
         $sequence =~ tr/ACGURYSWKMBDHVacguryswkmbdhv/UGCAYRSWMKVHDBugcayrswmkvhdb/;
@@ -203,13 +209,6 @@ sub fu_printfastq {
 }
 
 # Split string into lines
-=head2 split_string
-
-    my $formatted = split_string($input_string);
-
-Splits a string into lines of length $fu_linesize. Returns the formatted string with line breaks.
-
-=cut
 sub split_string {
     my $input_string = $_[0];
     return unless defined $input_string;
